@@ -78,8 +78,8 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/JavaScript-Mastery-Pro/e-commerce.git
-cd e-commerce
+https://github.com/angel-iscoding/Nike-Ecommerce-Clone.git
+cd Nike-Ecommerce-Clone
 ```
 
 **Installation**
